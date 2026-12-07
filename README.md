@@ -2,6 +2,10 @@
 
 # Laravel Go LGPD Records
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-records?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-records/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-records/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-records/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lgpd-records?style=flat-square)](LICENSE.md)
+
 LGPD records of processing activities (art. 37) for [Laravel for Go](https://go.laravel.com): the controller, the DPO (art. 41) and each processing activity, joined with the personal data declared on the [laravel-go-lgpd](https://github.com/jeffersongoncalves/laravel-go-lgpd) models it processes. `lgpd:ropa` prints or exports them, and `PrivacyPolicy` renders a privacy policy page from them (English or Portuguese).
 
 Go port of [jeffersongoncalves/laravel-lgpd-records](https://github.com/jeffersongoncalves/laravel-lgpd-records).
